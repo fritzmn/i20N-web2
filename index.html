@@ -42,7 +42,6 @@
     .btn-gprotect { background: linear-gradient(135deg, #ef233c 0%, #9b0b1d 100%); border: 1px solid rgba(255, 255, 255, 0.15); box-shadow: 0 4px 14px rgba(239, 35, 60, 0.35); margin-bottom: 10px; }
     .btn-gprotect.active { background: linear-gradient(135deg, #0096c7 0%, #023e8a 100%); border: 1px solid #48cae4; box-shadow: 0 4px 14px rgba(0, 150, 199, 0.4); }
     .btn-calib { background: linear-gradient(135deg, #6c757d 0%, #495057 100%); font-size: 13px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); margin-top: 2px; }
-
     .locked { opacity: 0.22; filter: grayscale(100%); pointer-events: none !important; }
     .lock-banner { background: linear-gradient(135deg, rgba(230, 57, 70, 0.22) 0%, rgba(155, 11, 29, 0.25) 100%); border: 1px solid var(--nred); color: #ffccd5; padding: 12px; border-radius: 12px; font-size: 12px; text-align: center; margin-top: 12px; width: 100%; max-width: 400px; font-weight: bold; line-height: 1.4; }
 
@@ -144,7 +143,6 @@
           </div>
           <button class="btn" style="background:var(--green); margin-top:14px; padding:10px; font-size:12px;" onclick="speichereAktivenSlot()">💾 AUSGEWÄHLTEN SLOT IM CHIP SPEICHERN</button>
         </div>
-
         <div id="fxContainerCard" class="card">
           <div class="card-title"><span>✨ 24 Show-Effekte</span></div>
           <div class="sub-label" style="margin-top:0;"><span>⚡ Effekt-Geschwindigkeit</span><span id="spdText">50%</span></div>
@@ -279,7 +277,6 @@
       }
     }, 3000);
   }
-
   async function verbindeGatt(device) {
     const s = await device.gatt.connect();
     const svc = await s.getPrimaryService('4fafc201-1fb5-459e-8fcc-c5c9c331914c');
@@ -549,6 +546,9 @@
   
   // Versucht beim Laden der Seite sofort nach bekannten Geräten zu suchen
   window.addEventListener('load', () => { autoConnectVersuch(false); });
+
+
+
 </script>
 </body>
 </html>
